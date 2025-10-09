@@ -7,7 +7,7 @@ function Creator() {
   useEffect(() => {
     const fetchAdmins = async () => {
       const { data } = await axios.get(
-        "http://localhost:4001/api/users/admins",
+        "https://social-media-blogging-app-backend1.onrender.com/api/users/admins",
         {
           withCredentials: true,
         }
